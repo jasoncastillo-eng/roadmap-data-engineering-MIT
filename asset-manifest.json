@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/roadmap-data-engineering-MIT/static/css/main.e6c13ad2.css",
+    "main.js": "/roadmap-data-engineering-MIT/static/js/main.a00edc67.js",
+    "static/js/453.f347634b.chunk.js": "/roadmap-data-engineering-MIT/static/js/453.f347634b.chunk.js",
+    "index.html": "/roadmap-data-engineering-MIT/index.html",
+    "main.e6c13ad2.css.map": "/roadmap-data-engineering-MIT/static/css/main.e6c13ad2.css.map",
+    "main.a00edc67.js.map": "/roadmap-data-engineering-MIT/static/js/main.a00edc67.js.map",
+    "453.f347634b.chunk.js.map": "/roadmap-data-engineering-MIT/static/js/453.f347634b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a00edc67.js"
+  ]
+}
